@@ -1,0 +1,1 @@
+Welcome to the hotseat.io wiki! This wiki documents information about the Hotseat website.
